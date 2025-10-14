@@ -1,0 +1,197 @@
+<!DOCTYPE HTML>
+<html>
+
+<head lang="en">
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Dahrio Francois - Portfolio</title>
+	<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+	<h1>Dahrio Francois</h1>
+	<<nav>
+		<ul>
+			<li><a href="#about">About Me</a></li>
+			<li><a href="#school">School Life</a></li>
+			<li><a href="#work">Work Experience</a></li>
+			<li><a href="#hobbies">Hobbies</a></li>
+			<li><a href="#contact">Contact</a>
+				<ul>
+					<li><a href="index.html">Home</a></li>
+					<li><a href="flexbox-projects.html">Projects</a></li>
+					<li><a href="grid-gallery.html">Gallery</a></li>
+					<li><a href="bootstrap-resume.html">Resume</a></li>
+				</ul>
+			</li>
+		</ul>
+		</nav>
+
+		<section id="about">
+			<h2 class="section-title">About Me</h2>
+			<div class="content-section">
+				<img src="./images/IMG-20220629-WA0025.jpg" alt="Dahrio Francois" width="300" height="400">
+
+				<p>My name is Dahrio Francois, I am 21 years old and my birthday is the on the 24th of August. I live
+					with
+					my mom, dad and brother. I've gone to 4 different schools growing up, and without a phone until
+					grade 4,
+					I lost contact with a lot of friends.
+					I generally keep to myself and read on my phone or books if I happen to have them on me.
+				</p>
+
+				<blockquote><strong>Our greatest weakness lies in giving up. The most certain way to succeed is always
+						to
+						try just one more time. By Thomas A. Edison.</strong></blockquote>
+
+				<p>
+					A quote that relates to my experiences growing up a lot, as life throws a lot of obstacles at you,
+					but
+					if you just let it keep you down then, you can't grow from them. Another thing about me is that I am
+					a
+					good multitasker,
+					able to keep track of a lot of things happening in front of me without much issue. As well as having
+					a
+					very vivid imagination, being capable of picturing stories, worlds and many different experiences.
+				</p>
+
+				<p>I'm a very hard-worker but I'm also <em>equally hard on myself</em> whenever I fail on a certain task
+					that I know I'm capable of. So I like challenging myself to try different things and experiences to
+					test
+					if I am or am not capable of it.</p>
+
+			</div>
+		</section>
+
+		<section id="school">
+			<article>
+				<h2 class="section-title">School Life</h2>
+				<div class="content-section">
+					<table>
+						<caption><strong>Academic Timeline</strong></caption>
+						<tbody>
+							<tr>
+								<td>
+									St. Anthony
+								</td>
+								<td>
+									St. George
+								</td>
+								<td>
+									St.Rita
+								</td>
+								<td>
+									Frank Ryan
+								</td>
+								<td>
+									St. Mother Teresa
+								</td>
+								<td>
+									Algonquin College
+								</td>
+							</tr>
+
+							<tr>
+								<td>Grades 1-3</td>
+								<td>Grade 4</td>
+								<td>Grades 5-6</td>
+								<td>Start of Grade 7</td>
+								<td>Grade 7-12</td>
+								<td>Current</td>
+							</tr>
+
+						</tbody>
+					</table>
+				</div>
+			</article>
+		</section>
+
+		<section id="work">
+			<h2 class="section-title">Work Experience</h2>
+			<div class="content-section">
+				<aside>Volunteering Work - Summer Camp</aside>
+				<aside>School Projects: Creating an idea for an app, Created a board game from scratch including
+					designs.
+				</aside>
+			</div>
+		</section>
+
+		<section id="hobbies">
+			<h2 class="section-title">Hobbies</h2>
+			<div class="content-section">
+				<ul>Playing Video Games: A hobby that stemmed from childhood.</ul>
+				<video controls src="./images/Guilty Gear -Strive-   2023-11-28 23-49-20.mp4"></video>
+				<ul>Reading: I tend to read a lot, whether it's books, forums and other interesting info.</ul>
+				<img src="./images/Amulet.jpg" alt="Book" width="300" height="400">
+				<ul>Listening to music: Whenever I'm feeling listless or just wanna try to focus a little, I play songs
+					in
+					the background.</ul>
+				<audio controls src="images/Maplestory_Theme_Music.mp3"></audio>
+			</div>
+		</section>
+
+		<section id="contact">
+			<h2 class="section-title">Contact Info</h2>
+			<div class="content-section">
+				<form action="#" method="post">
+					<!-- Name field -->
+					<div>
+						<label for="name">Name:</label>
+						<input type="text" id="name" name="name" required>
+					</div>
+
+					<div>
+						<!-- Email field -->
+						<label for="email">Email:</label>
+						<input type="email" id="email" name="email" required>
+					</div>
+
+					<div>
+						<!-- Phone number field -->
+						<label for="phone">Phone Number:</label>
+						<input type="tel" id="phone" name="phone" required>
+					</div>
+
+					<div>
+						<!-- Preferred contact method dropdown -->
+						<label for="preferred-method">Preferred Contact Method:</label>
+						<select id="preferred-method" name="preferred-method" required>
+							<option value="">Select an option</option>
+							<option value="email">Email</option>
+							<option value="phone">Phone</option>
+							<option value="both">Both</option>
+						</select>
+					</div>
+
+					<div>
+						<!-- Reason for contact dropdown -->
+						<label for="reason">Reason for Contact:</label>
+						<select id="reason" name="reason" required>
+							<option value="">Select a reason</option>
+							<option value="job">Job Opportunity</option>
+							<option value="collaboration">Collaboration</option>
+							<option value="general">General Inquiry</option>
+						</select>
+					</div>
+
+					<div>
+						<!-- Message field -->
+						<label for="message">Message:</label>
+						<textarea id="message" name="message" rows="5" cols="30" required></textarea>
+					</div>
+
+					<!-- Submit button -->
+					<button type="submit">Send Message</button>
+				</form>
+			</div>
+		</section>
+
+</body>
+
+<footer>
+	<p>fran0562@algonquinlive.com</p>
+	<p>Phone Number: 343-551-6010</p>
+	<p>City: Nepean</p>
+	<p><a href="https://ca.linkedin.com/in/dahrio-francois-5365a7220">Linkedin</a></p>
+	<p><a href="https://github.com/DahrioFr">Github</a></p>
+</footer>

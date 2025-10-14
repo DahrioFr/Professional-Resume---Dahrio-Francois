@@ -1,0 +1,190 @@
+/* Scoped Header: Overrides styles.css nav tag rules with class-based Flexbox (higher specificity) */
+.header {
+    background-color: #333;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+.site-title {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    /* Inherits h1 styles from styles.css but overrides color if needed */
+    color: white; /* Ensures white text on dark bg */
+}
+
+.navbar {
+    background-color: #333; /* Matches header for consistency */
+    padding: 0.5rem;
+}
+
+.nav-menu {
+    display: flex !important; /* Force Flexbox over styles.css 'display: inline' on li */
+    justify-content: space-between;
+    list-style: none;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0; /* Override any padding from styles.css nav ul */
+}
+
+.nav-menu li {
+    flex: 1; /* Even distribution */
+    display: block !important; /* Override styles.css 'display: inline' */
+    margin: 0; /* Reset any margins */
+}
+
+.nav-menu a {
+    color: white; /* Override styles.css nav a color */
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    padding: 0.5rem;
+    border-radius: 3px; /* Match styles.css rounding */
+}
+
+.nav-menu a:hover {
+    background-color: #555; /* Custom hover; overrides styles.css lightblue */
+}
+
+/* Scoped Main Content: Centers and pads the gallery */
+.main-content {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: transparent; /* Inherit from body gray if needed */
+}
+
+/* Scoped Section Title: Enhances styles.css h2 without overriding globals */
+.gallery-section .section-title {
+    margin-bottom: 2rem;
+    font-size: 2.5rem;
+    color: black; /* Matches styles.css h2 but ensures visibility */
+    border: 1px solid #cccccc; /* Inherit from .section-title in styles.css */
+    border-radius: 5px;
+    padding: 1rem; /* Add padding for better look */
+}
+
+/* Gallery Grid Container: Core Grid (no conflicts here) */
+.gallery-grid {
+    display: grid; /* Turn into grid container */
+    grid-template-columns: repeat(4, 1fr); /* 4 equal columns */
+    grid-template-rows: auto; /* Auto-sized rows */
+    gap: 1.5rem; /* Space between items */
+    width: 100%; /* Full width - ensures it expands */
+    max-width: 1200px; /* Matches main-content */
+}
+
+/* Grid Items: Base styles (scoped to gallery) */
+.grid-item {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    /* No display override - behaves as grid item */
+}
+
+.grid-item img {
+    width: 100% !important; /* CRITICAL OVERRIDE: Force 100% width over styles.css 'width: 50%' */
+    height: auto;
+    display: block;
+    border: none; /* Remove styles.css img border for clean gallery look */
+    border-radius: 0; /* Reset rounding - apply to .grid-item if needed */
+    margin: 0; /* Reset styles.css img margin */
+    box-sizing: border-box;
+}
+
+.grid-item figcaption {
+    padding: 1rem;
+    background-color: #f9f9f9;
+    text-align: left; /* Matches styles.css p alignment */
+    font-style: italic;
+    color: #666;
+    /* Inherit p font from styles.css (Georgia, 16px) */
+}
+
+/* Spanning Classes: Asymmetrical layout */
+.featured {
+    grid-column: span 2; /* Span 2 columns for featured images */
+}
+
+.tall {
+    grid-row: span 2; /* Span 2 rows for tall images */
+}
+
+.wide {
+    grid-column: span 2; /* Span 2 columns for wide images */
+}
+
+/* Responsive Media Queries: Adjust grid only */
+@media (max-width: 1024px) {
+    .gallery-grid {
+        grid-template-columns: repeat(3, 1fr); /* 3 columns on tablets */
+    }
+    
+    .featured,
+    .wide {
+        grid-column: span 3; /* Full width for featured */
+    }
+}
+
+@media (max-width: 768px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 columns */
+        gap: 1rem;
+    }
+    
+    .featured,
+    .wide,
+    .tall {
+        grid-column: span 2; /* Full width spanning */
+        grid-row: span 1; /* Reset row span */
+    }
+    
+    .main-content {
+        padding: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .gallery-grid {
+        grid-template-columns: 1fr; /* Single column on mobile */
+        gap: 1rem;
+    }
+    
+    .featured,
+    .wide,
+    .tall {
+        grid-column: span 1;
+        grid-row: span 1;
+    }
+    
+    .main-content {
+        padding: 1rem;
+    }
+    
+    /* Ensure images don't exceed screen on mobile */
+    .grid-item img {
+        width: 100% !important;
+    }
+}
+
+/* Scoped Footer: Matches your styles.css footer but ensures consistency */
+.footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+.footer a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}

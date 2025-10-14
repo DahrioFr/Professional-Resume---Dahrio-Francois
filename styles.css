@@ -1,0 +1,366 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    font-family: aptos-display;
+    background-color: gray;
+
+}
+
+h1 {
+
+    font-family: Arial, sans-serif;
+    font-size: 36px;
+    font-weight: bold;
+    color: black;
+    text-align: center;
+}
+
+h2 {
+
+    font-family: Arial, sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+    color: gray;
+    text-align: center;
+}
+
+p {
+
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-weight: normal;
+    color: black;
+    text-align: left;
+    line-height: 1.5;
+
+}
+
+
+#header {
+
+    background-color: lightgray;
+    color: darkgray;
+
+}
+
+#about {
+
+    background-color: beige;
+    color: black;
+
+}
+
+#school {
+
+    background-color: lightgray;
+    color: black;
+
+}
+
+#work {
+
+    background-color: lightgray;
+    color: black;
+
+}
+
+#hobbies {
+
+    background-color: beige;
+    color: black;
+
+}
+
+#contact {
+
+    background-color: beige;
+    color: black;
+
+}
+
+.section-title {
+
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    text-align: center;
+    color: black;
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 2.5rem;
+
+}
+
+.content-section {
+
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 800px;
+    border: 1px solid #cccccc;
+
+}
+
+.content-section p {
+
+    text-indent: 20px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+nav {
+
+    background-color: #f5f5f5;
+    padding: 10px 0;
+    margin-bottom: 20px;
+    text-align: center;
+
+}
+
+nav ul {
+
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+
+}
+
+nav ul li {
+
+    display: inline;
+    /* Keeping the nav list inline */
+    margin-right: 2opx;
+    /* Spacing between list items */
+
+}
+
+nav a {
+
+    text-decoration: none;
+    /* Remove underlines */
+    color: #333333;
+    /* Dark text for contrast */
+    padding: 10px 15px;
+    /* Internal spacing around each link (top/bottom 10px, left/right 15px) */
+    background-color: transparent;
+    /* removing background */
+    border-radius: 3px;
+    /* rounding the border */
+
+}
+
+nav a:hover {
+
+    background-color: lightblue;
+    color: #00695c;
+
+}
+
+nav a:visited {
+    color:purple;
+}
+
+body > img {
+
+    width: 50%;
+    height: auto;
+    border: 2px solid #cccccc;
+    border-radius: 5px;
+    /* Rounded Corners */
+    margin: 10px;
+    box-sizing: border-box;
+
+}
+
+.profile-photo {
+
+    float: right;
+    margin: 0 0 10px 10px;
+    /* bottom and left margin */
+    border-radius: 50%;
+    /* if you want circular profile photo */
+    width: 150px;
+    /* fixed size for profile photo */
+    height: auto;
+
+}
+
+video {
+
+    width: 100%;
+    /* responsive width */
+    max-width: 600px;
+    /* optional max width */
+    height: auto;
+    /* maintain aspect ratio */
+    margin: 10px 0;
+    /* vertical spacing */
+    display: block;
+    /* ensures margin works properly */
+
+}
+
+audio {
+
+    display: block;
+    margin: 10px 0;
+    width: 100%;
+    max-width: 600px;
+
+}
+
+/* Style the entire table */
+table {
+    width: 100%;
+    /* or max-width: 800px; to fit content nicely */
+    border-collapse: collapse;
+    /* removes spacing between borders */
+    margin: 20px 0;
+    /* spacing above and below the table */
+    font-family: Arial, sans-serif;
+    /* clean font */
+    font-size: 16px;
+}
+
+/* Style the caption */
+caption {
+    caption-side: top;
+    font-weight: bold;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    color: #333333;
+}
+
+/* Borders and padding for table headers and data cells */
+th,
+td {
+    border: 2px solid #000000;
+    /* subtle border */
+    padding: 12px 15px;
+    /* internal spacing */
+
+}
+
+/* Header row styling */
+th {
+    background-color: #f5f5f5;
+    /* light gray background for headers */
+    text-align: center;
+    /* center header text */
+    color: #333333;
+}
+
+/* Data cell alignment */
+td {
+    text-align: left;
+    /* left align data cells */
+    color: #555555;
+}
+
+/* Style the entire form */
+form {
+    max-width: 600px;
+    /* limit form width */
+    margin: 20px auto;
+    /* center form with vertical spacing */
+    font-family: Arial, sans-serif;
+    /* consistent font */
+    font-size: 16px;
+    color: #333333;
+}
+
+/* Style labels */
+form label {
+    display: block;
+    /* labels on their own line */
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+/* Style text inputs, textarea, and select */
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form input[type="password"],
+form textarea,
+form select {
+    width: 100%;
+    /* full width of form container */
+    padding: 10px 12px;
+    /* internal spacing */
+    margin-bottom: 15px;
+    /* spacing between fields */
+    border: 1px solid #cccccc;
+    /* subtle border */
+    border-radius: 4px;
+    /* slightly rounded corners */
+    background-color: #fafafa;
+    /* light background */
+    font-family: inherit;
+    /* inherit from form */
+    font-size: 16px;
+    box-sizing: border-box;
+    /* include padding in width */
+    transition: border-color 0.3s ease;
+}
+
+/* Change border color on focus for better UX */
+form input[type="text"]:focus,
+form input[type="email"]:focus,
+form input[type="tel"]:focus,
+form input[type="password"]:focus,
+form textarea:focus,
+form select:focus {
+    border-color: #66afe9;
+    outline: none;
+    background-color: #fff;
+}
+
+/* Style textarea height */
+form textarea {
+    min-height: 100px;
+    resize: vertical;
+    /* allow vertical resize */
+}
+
+/* Style buttons with .form-button class */
+.form-button {
+    background-color: #00695c;
+    /* dark teal */
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-family: inherit;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+/* Button hover effect */
+.form-button:hover {
+    background-color: #004d40;
+    /* darker teal on hover */
+}
+
+.footer {
+	background-color: #333;
+	color: white;
+	text-align: center;
+	padding: 1rem;
+	margin-top: auto;
+	/* Push footer to bottom if needed */
+}
+
+.footer a {
+	color: #007bff;
+	text-decoration: none;
+}
+
+.footer a:hover {
+	text-decoration: underline;
+}
